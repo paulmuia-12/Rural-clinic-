@@ -12,7 +12,7 @@ It also checks what happens if the diesel price goes down or up by 20%.
 
 FILES IN THIS FOLDER
 --------------------
-clinic.py        The Python program (run this one).
+rural clinic.py        The Python program (run this one).
 parameters.txt   The input data (load, prices, costs). You can edit it.
 results.txt      Created by the program: yearly cost table and payback times.
 plot.png         Created by the program: graph of cumulative cost over 10 years.

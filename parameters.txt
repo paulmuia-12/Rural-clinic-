@@ -1,0 +1,7 @@
+daily_load = 15
+diesel_price = 232.17
+fuel_use = 0.35
+gen_maintenance = 104000
+solar_capital = 1000000
+solar_maintenance = 10000
+years = 10

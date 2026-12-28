@@ -72,9 +72,11 @@ sooner, and one checks that a negative price is rejected.
 
 ASSUMPTIONS AND LIMITS
 ----------------------
-- Load and prices stay the same every year.
-- No inflation, interest, or battery replacement is included.
+- The rural clinic operates 365 days a year.
+- Load and  local diesel prices in Isiolo stay the same every year over the 10 year period.
 - The solar system lasts longer than 10 years.
+- The maintenance costs for both generator and solar remain the same every year over the 10 year period.
+
 
 DATA SOURCES
 ------------
